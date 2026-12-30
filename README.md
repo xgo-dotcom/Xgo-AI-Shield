@@ -123,6 +123,8 @@ trusting it.
 | `GUARDRAILS.md` | Short guide on AI guardrails |
 | `README.md` | This file |
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `GEMINI.md` · `LICENSE` · `PRIVACY.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
+
 ## Limits and honest notes
 
 - Pattern matching catches known strings, not new or clever attacks.
@@ -146,7 +148,7 @@ trusting it.
 ## How Xgo compares with the big platforms — honestly
 
 - **Simple:** single-file or standard-library code a buyer can read, edit, and run on their own computer. No hidden service, no black box, no 100-file install.
-- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. One-off price, no monthly fee, no per-message bill.
+- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. Subscription only — no one-off purchase and no per-message bill from Xgo; cancel any time through Stripe (or PayPal once live).
 - **Yours to keep:** the files are the buyer's to run and change. No account to be locked out of, no platform change that takes a feature away overnight.
 - **Honest limits, in writing:** every pack says what it does not do.
 
@@ -189,3 +191,12 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
 - PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
 
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo AI Shield uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: Visible wording is now realistic with no DEMO badge; the full honest limits stay in this README,….
